@@ -1,4 +1,3 @@
-```php
 @extends('layouts.app')
 
 @section('title', 'Daftar Event')
@@ -233,4 +232,3 @@
     </div>
 
 @endsection
-```
